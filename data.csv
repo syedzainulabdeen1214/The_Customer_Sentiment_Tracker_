@@ -1,0 +1,18 @@
+import pandas as pd
+
+data = [
+    {"review_text": "This product is amazing! Highly recommend it.", "sentiment": "Positive", "emoji": "🔥", "category": "Product"},
+    {"review_text": "Worst purchase ever. Totally disappointed.", "sentiment": "Negative", "emoji": "⚠️", "category": "Product"},
+    {"review_text": "Delivery was fast, item as described.", "sentiment": "Positive", "emoji": "📦", "category": "Delivery"},
+    {"review_text": "Customer service was horrible.", "sentiment": "Negative", "emoji": "❌", "category": "Service"},
+    {"review_text": "Exceeded my expectations!", "sentiment": "Positive", "emoji": "🌟", "category": "Product"},
+    {"review_text": "Item arrived broken, very upset.", "sentiment": "Negative", "emoji": "💔", "category": "Product"},
+    {"review_text": "Excellent quality, I am satisfied.", "sentiment": "Positive", "emoji": "✅", "category": "Product"},
+    {"review_text": "Will never buy from this seller again.", "sentiment": "Negative", "emoji": "👎", "category": "Service"},
+    {"review_text": "Fast shipping and product works perfectly.", "sentiment": "Positive", "emoji": "🚀", "category": "Delivery"},
+    {"review_text": "Poor packaging, but product is okay.", "sentiment": "Negative", "emoji": "📦", "category": "Delivery"},
+]
+
+df = pd.DataFrame(data)
+df.to_csv("customer_reviews.csv", index=False)
+print("✅ Dataset ready: customer_reviews.csv")
